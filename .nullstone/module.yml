@@ -1,0 +1,19 @@
+org_name: nullstone
+name: gcp-firestore-collection
+friendly_name: Firestore Collection
+description: Adds a collection with TTL to a Firestore database and grants a GCP app access
+category: capability
+subcategory: datastores
+provider_types:
+    - gcp
+platform: firestore
+subplatform: ""
+type: ""
+appCategories:
+    - container
+    - serverless
+    - server
+is_public: true
+tool_name: opentofu
+include: []
+source_url: https://github.com/nullstone-modules/gcp-firestore-collection
